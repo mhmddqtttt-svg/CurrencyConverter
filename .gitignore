@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+*.log
+CurrencyConverter-Study/
+CurrencyConverter-Study-Guide.*
